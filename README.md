@@ -28,7 +28,7 @@ Customers on flexible, no-commitment contracts churn at more than **15x** the ra
 
 **Churn by Tenure**
 
-Grouped customers into tenure buckets (0-1yr, 1-2yr, 2-4yr, 4-5yr, 5-6yr) to visualize how churn risk shifts over a customer's lifecycle. Churn is heavily concentrated among newer customers, with risk dropping off substantially the longer a customer stays — reinforcing the value of strong onboarding and early-tenure retention efforts. (This bucketed feature was used for visualization only and excluded from the model in favor of the raw numeric `tenure` column.)
+Grouped customers into tenure buckets (0-1yr, 1-2yr, 2-4yr, 4-5yr, 5-6yr) to visualize how churn risk shifts over a customer's lifecycle. Churn is heavily concentrated among newer customers, with risk dropping off substantially the longer a customer stays — reinforcing the value of strong onboarding and early-tenure retention efforts. 
 
 ## 🔧 Approach
 
